@@ -6,4 +6,6 @@ Gershman, S.J. (2015). [A unifying probabilistic view of associative learning](h
 * [Temporal difference learning model](https://github.com/sjgershm/RL-tutorial/blob/master/TD.m)
 * [Kalman temporal difference learning model](https://github.com/sjgershm/RL-tutorial/blob/master/KTD.m)
 
-To get started, try the model simulations in [simulate_models.m](https://github.com/sjgershm/RL-tutorial/blob/master/simulate_models.m)
+To get started, try the model simulations in [simulate_models.m](https://github.com/sjgershm/RL-tutorial/blob/master/simulate_models.m).
+
+To do the exercises, see [this page](https://github.com/sjgershm/RL-tutorial/wiki/Exercises).
