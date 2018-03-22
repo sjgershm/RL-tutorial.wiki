@@ -1,5 +1,5 @@
 The models in this repo are all described fully in this paper:
-Gershman, S.J. (2015). [A unifying probabilistic view of associative learning](http://gershmanlab.webfactional.com/pubs/Gershman15AssocLearning.pdf). PLOS Computational Biology, 11, e1004567. 
+Gershman, S.J. (2015). [A unifying probabilistic view of associative learning](http://gershmanlab.webfactional.com/pubs/Gershman15_KTD.pdf). PLOS Computational Biology, 11, e1004567. 
 
 * [Rescorla-Wagner model](https://github.com/sjgershm/RL-tutorial/blob/master/RW.m)
 * [Kalman Rescorla-Wagner model](https://github.com/sjgershm/RL-tutorial/blob/master/KRW.m)
